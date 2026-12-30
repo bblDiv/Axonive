@@ -15,9 +15,9 @@ function Toggle({ label, checked, onChange, disabled }: {
         aria-checked={checked}
         disabled={disabled}
         onClick={() => onChange(!checked)}
-        className={`relative w-7 h-4 rounded-full transition-colors ${checked ? 'bg-[#22d3ee]' : 'bg-white/15'}`}
+        className={`relative shrink-0 w-7 h-4 rounded-full transition-colors ${checked ? 'bg-[#22d3ee]' : 'bg-white/15'}`}
       >
-        <span className={`absolute top-0.5 w-3 h-3 rounded-full bg-white transition-transform ${checked ? 'translate-x-3.5' : 'translate-x-0.5'}`} />
+        <span className={`absolute top-0.5 left-0 w-3 h-3 rounded-full bg-white transition-transform ${checked ? 'translate-x-3.5' : 'translate-x-0.5'}`} />
       </button>
     </label>
   );
